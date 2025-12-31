@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Check Emirates ID Status Online</title>
+<meta name="description" content="Learn how to check Emirates ID status online using application number, Emirates ID, passport details, or ICA portal. Simple, clear, and beginner-friendly guide.">
+<meta name="robots" content="index, follow">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #00d4ff;
+  --secondary: #7c3aed;
+  --accent: #ec4899;
+  --dark: #0a0e27;
+  --card-bg: rgba(15, 23, 42, 0.6);
+  --text: #e2e8f0;
+  --text-muted: #94a3b8;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--dark);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Animated Background */
+.bg-animation {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: radial-gradient(circle at 20% 50%, rgba(124, 58, 237, 0.15) 0%, transparent 50%),
+              radial-gradient(circle at 80% 80%, rgba(236, 72, 153, 0.15) 0%, transparent 50%),
+              radial-gradient(circle at 40% 20%, rgba(0, 212, 255, 0.1) 0%, transparent 50%);
+  animation: bgShift 20s ease infinite;
+}
+
+@keyframes bgShift {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-20px) scale(1.05); }
+}
+
+/* Header */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(10, 14, 39, 0.8);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+}
+
+header.scrolled {
+  background: rgba(10, 14, 39, 0.95);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.theme-toggle {
+  padding: 0.5rem 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50px;
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Hero Section */
+.hero {
+  padding: 150px 2rem 100px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(135deg, #fff 0%, var(--primary) 50%, var(--accent) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: fadeInUp 0.8s ease;
+  line-height: 1.2;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  color: var(--text-muted);
+  max-width: 700px;
+  margin: 0 auto 3rem;
+  animation: fadeInUp 0.8s ease 0.2s backwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0, 212, 255, 0.3);
+  animation: fadeInUp 0.8s ease 0.4s backwards;
+}
+
+.cta-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(0, 212, 255, 0.4);
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem 5rem;
+}
+
+/* Cards */
+.card {
+  background: var(--card-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  padding: 3rem;
+  margin-bottom: 2rem;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary), var(--secondary), var(--accent));
+  transform: scaleX(0);
+  transition: transform 0.4s ease;
+  transform-origin: left;
+}
+
+.card:hover::before {
+  transform: scaleX(1);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.card h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.card h3 {
+  font-size: 1.5rem;
+  margin: 2rem 0 1rem;
+  color: var(--primary);
+}
+
+.card p {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+  line-height: 1.8;
+}
+
+.card a {
+  color: var(--primary);
+  text-decoration: none;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.card a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--primary);
+  transition: width 0.3s ease;
+}
+
+.card a:hover::after {
+  width: 100%;
+}
+
+/* Feature Grid */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.feature-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  border-color: rgba(0, 212, 255, 0.3);
+  box-shadow: 0 20px 40px rgba(0, 212, 255, 0.2);
+}
+
+.feature-icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  font-size: 1.8rem;
+}
+
+.feature-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.feature-card p {
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+/* Footer */
+footer {
+  background: rgba(10, 14, 39, 0.8);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 3rem 2rem;
+  text-align: center;
+  margin-top: 5rem;
+}
+
+footer p {
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+/* Light Mode */
+body.light-mode {
+  --dark: #f8fafc;
+  --card-bg: rgba(255, 255, 255, 0.8);
+  --text: #1e293b;
+  --text-muted: #475569;
+  background: linear-gradient(135deg, #f8fafc, #e0e7ff);
+}
+
+body.light-mode .bg-animation {
+  background: radial-gradient(circle at 20% 50%, rgba(124, 58, 237, 0.08) 0%, transparent 50%),
+              radial-gradient(circle at 80% 80%, rgba(236, 72, 153, 0.08) 0%, transparent 50%),
+              radial-gradient(circle at 40% 20%, rgba(0, 212, 255, 0.06) 0%, transparent 50%);
+}
+
+body.light-mode header {
+  background: rgba(248, 250, 252, 0.8);
+}
+
+body.light-mode .card {
+  border-color: rgba(0, 0, 0, 0.08);
+}
+
+body.light-mode .card:hover {
+  border-color: rgba(0, 0, 0, 0.15);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    padding: 120px 1.5rem 80px;
+  }
+  
+  .card {
+    padding: 2rem 1.5rem;
+  }
+  
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Scroll Animations */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+<body>
+
+<div class="bg-animation"></div>
+
+<header id="header">
+  <div class="header-inner">
+    <div class="logo">Emirates ID Guide</div>
+    <button class="theme-toggle" onclick="toggleTheme()">Toggle Theme</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Check Your Emirates ID Status Online</h1>
+    <p>Track your Emirates ID application instantly with our simple, stress-free guide. Get real-time updates in seconds.</p>
+    <a href="https://www.emirates.com/" class="cta-button">Get Started →</a>
+  </section>
+
+  <div class="container">
+    <div class="card fade-in" id="guide">
+      <h2>📱 Quick & Easy Status Check</h2>
+      <p>Waiting for an Emirates ID can feel like waiting for food delivery when you're already hungry. You keep checking your phone and hoping for good news. Many people go through this feeling, especially when the ID is needed for work, banking, or travel.</p>
+      <p>The short and clear answer is this: You can check your Emirates ID status online by using your application number, Emirates ID number, passport details, or by visiting the official ICA portal. Once you know where to look and what to enter, the process becomes quick and calm.</p>
+      <p>This guide explains everything in simple language. Each step is explained in a way that even someone using the internet for the first time can follow along.</p>
+    </div>
+
+    <div class="feature-grid fade-in">
+      <div class="feature-card">
+        <div class="feature-icon">📄</div>
+        <h3>Application Number</h3>
+        <p>Track using your unique application number provided during submission</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🆔</div>
+        <h3>Emirates ID Number</h3>
+        <p>Use your existing Emirates ID for renewals and replacements</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🛂</div>
+        <h3>Passport Details</h3>
+        <p>Perfect for new applicants without an Emirates ID yet</p>
+      </div>
+    </div>
+
+    <div class="card fade-in">
+      <h2>🌟 Why Check Online?</h2>
+      <p>Checking your <a href="https://emiratesidstatus.org/" target="_blank">Emirates ID status</a> online gives peace of mind. Instead of guessing or calling offices, you get updates directly on your screen. This is one of the best conveniences offered to residents and citizens in the UAE.</p>
+      <p>Many people worry about delays without knowing the reason. When you check the status online, you see whether the card is under process, printed, or ready for delivery.</p>
+      <p>The online system also helps people who are new to the UAE. If you're unfamiliar with local processes, online tracking makes things simpler.</p>
+    </div>
+
+    <div class="card fade-in">
+      <h2>🔍 Tracking Methods</h2>
+      
+      <h3>Method 1: Application Number</h3>
+      <p>The application number method is one of the easiest ways to track your Emirates ID. This number is usually given when you apply for a new ID or renew an existing one.</p>
+      <p>Once submitted, the system shows your current status. You may see messages related to processing, printing, or dispatch. This method works well for first-time applicants and new residents.</p>
+      
+      <h3>Method 2: Emirates ID Number</h3>
+      <p>If you already have an Emirates ID number, checking the status becomes even easier. This method is often used for renewals or replacements.</p>
+      <p>The system displays your current card status clearly, which helps with planning next steps. This transparency removes confusion and unnecessary stress.</p>
+      
+      <h3>Method 3: Passport Details</h3>
+      <p>Passport-based tracking is helpful for new applicants who don't yet have an Emirates ID number.</p>
+      <p>This option allows people to stay informed even when documents are handled by employers or sponsors. It also helps families track applications easily.</p>
+    </div>
+
+    <div class="card fade-in">
+      <h2>🏛️ Using the ICA Portal</h2>
+      <p>The ICA portal is the main platform for Emirates ID tracking. It works smoothly on desktop and mobile devices.</p>
+      <p>The portal is available at all hours, which suits busy schedules. Security and clarity are handled properly, which builds trust.</p>
+    </div>
+
+    <div class="card fade-in">
+      <h2>📊 Understanding Status Messages</h2>
+      <p>Status messages show whether your ID is under process, printed, or ready for delivery.</p>
+      <p>Each message gives clarity and helps reduce worry. Understanding these messages helps people stay calm during waiting periods.</p>
+    </div>
+
+    <div class="card fade-in">
+      <h2>✨ Final Thoughts</h2>
+      <p>Checking your Emirates ID <a href="https://statuscard.bitbucket.io/" target="_blank">status</a> online is simple and practical. It saves time and keeps you informed.</p>
+      <p>This system respects people's time and energy. The next refresh might be the one that brings good news.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>Informational Guide • Designed for Clarity • Fast & User-Focused</p>
+</footer>
+
+<script>
+function toggleTheme() {
+  document.body.classList.toggle('light-mode');
+  localStorage.setItem('theme', document.body.classList.contains('light-mode') ? 'light' : 'dark');
+}
+
+// Load saved theme
+if (localStorage.getItem('theme') === 'light') {
+  document.body.classList.add('light-mode');
+}
+
+// Scroll animations
+const observerOptions = {
+  threshold: 0.1,
+  rootMargin: '0px 0px -100px 0px'
+};
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, observerOptions);
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+// Header scroll effect
+window.addEventListener('scroll', () => {
+  const header = document.getElementById('header');
+  if (window.scrollY > 50) {
+    header.classList.add('scrolled');
+  } else {
+    header.classList.remove('scrolled');
+  }
+});
+</script>
+
+</body>
+</html>
